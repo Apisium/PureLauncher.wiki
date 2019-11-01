@@ -19,8 +19,7 @@
 
 ```json
 [
- 
-" https://example.com/1.14.4.json",
+  "https://example.com/1.14.4.json",
   "http://example.net/mod1.json",
   {
     "type": "mod",
