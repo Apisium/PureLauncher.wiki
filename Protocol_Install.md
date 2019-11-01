@@ -26,4 +26,4 @@
     "urls": ["https://example.com/mod.jar"]
   }
 ]
-`
+```
