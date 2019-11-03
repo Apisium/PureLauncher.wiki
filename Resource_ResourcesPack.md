@@ -4,7 +4,7 @@
 
 ```json
 {
-  "type": "mod",
+  "type": "resourcesPack",
   "id": "<id>",
   "version": "<version>",
   "urls": [...<urls>],
