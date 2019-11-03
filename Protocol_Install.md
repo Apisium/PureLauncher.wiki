@@ -3,27 +3,31 @@
 ```json
 {
   "type": "install",
-  "data": [...<data>]
+  "resource": <resource>
 }
 ```
 
 ## 参数
 
-### data
+### resource
 
-类型: 数组<字符串/对象>
+类型: 字符串/资源对象
 
-若数组中的值是网络对象的网址字符串, 则自动从网络获取, 若为对象则直接读取
+若值伪资源对象的网址字符串, 则自动从网络获取, 若为对象则直接读取
 
 例子:
 
+```js
+"https://example.com/1.14.4.json"
+```
+
+```js
+"http://example.net/mod1.json"
+```
+
 ```json
-[
-  "https://example.com/1.14.4.json",
-  "http://example.net/mod1.json",
-  {
-    "type": "mod",
-    "urls": ["https://example.com/mod.jar"]
-  }
-]
+{
+  "type": "mod",
+  ...
+}
 ```
