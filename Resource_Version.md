@@ -7,7 +7,7 @@
   "type": "version",
   "version": "<version>",
   "json": <json>,
-  "resources": [...<resources>],
+  "resources": <resources>,
   "urls": [...<urls>],
   "source": "<source>",
   "website": "<website>",
@@ -33,23 +33,27 @@
 
 ### resources (版本内容) - 可选
 
-类型: 字符串/资源对象数组
+类型: 资源对象列表
 
-当前版本的版本内容, 可以填写直接资源对象, 或者资源对象的网络地址
+当前版本含有的资源列表
+
+格式为 `资源id: 资源对象/网络地址`
+
+可以填写直接资源对象, 或者资源对象的网络地址
 
 支持: 模组对象, 资源包对象, 插件对象, 地图对象, 服务器对象
 
 例子:
 
 ```json
-[
-  "http://example.com/mod1.json",
-  "http://a.com/ResourcesPack.json",
-  {
+{
+  "Notch/mod1": "http://example.com/mod1.json",
+  "Steve/ResourcePack": "http://a.com/ResourcesPack.json",
+  "Alice/mod": {
     "type": "mod",
     ...
   }
-]
+}
 ```
 
 ### urls (版本Jar的下载地址) - 可选
