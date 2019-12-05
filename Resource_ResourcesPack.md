@@ -5,11 +5,8 @@
 ```json
 {
   "type": "resourcesPack",
-  "id": "<id>",
   "version": "<version>",
   "urls": [...<urls>],
-  "title": "<title>",
-  "author": "<author>",
   "source": "<source>",
   "website": "<website>",
   "hashes": [...<hashes>],
@@ -19,12 +16,6 @@
 ```
 
 ## 参数
-
-### id (资源包的唯一ID)
-
-类型: 字符串
-
-由作者填写的, 保证不会发生重复的资源白ID
 
 ### version (资源包版本)
 
@@ -37,18 +28,6 @@
 类型: 字符串数组
 
 必须填写直链!
-
-### title (标题) - 可选
-
-类型: 字符串
-
-资源包的名字
-
-### author (作者名) - 可选
-
-类型: 字符串
-
-作者的ID
 
 ### source (当前json的绝对网络地址) - 可选
 
