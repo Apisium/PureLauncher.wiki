@@ -5,13 +5,10 @@
 ```json
 {
   "type": "version",
-  "id": "<id>",
   "version": "<version>",
   "json": <json>,
   "resources": [...<resources>],
   "urls": [...<urls>],
-  "title": "<title>",
-  "author": "<author>",
   "source": "<source>",
   "website": "<website>",
   "mcVersion": "<mcVersion>",
@@ -21,12 +18,6 @@
   "updateUrl": "<updateUrl>"
 }
 ```
-
-### id (版本的唯一ID)
-
-类型: 字符串
-
-由作者填写的, 保证不会发生重复的版本ID, **建议为当前版本的包名**
 
 ### version (版本号)
 
@@ -70,18 +61,6 @@
 ### mcVersion (支持的MC版本) - 可选, **建议填写**
 
 类型: 符合 [语义化版本](https://semver.org/lang/zh-CN) 规则的MC版本
-
-### title (标题) - 可选
-
-类型: 字符串
-
-版本的名字
-
-### author (作者名) - 可选
-
-类型: 字符串
-
-作者的ID
 
 ### source (当前json的绝对网络地址) - 可选
 
