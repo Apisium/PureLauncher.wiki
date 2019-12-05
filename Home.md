@@ -7,6 +7,7 @@
 
 ## 资源
 
+- [基础-必看](./Resource)
 - [版本](./Resource_Version)
 - 插件
 - [模组](./Resource_Mod)
