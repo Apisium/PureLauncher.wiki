@@ -4,12 +4,9 @@
 
 ```json
 {
-  "type": "mod",
-  "id": "<id>",
+  "type": "Mod",
   "version": "<version>",
   "urls": [...<urls>],
-  "title": "<title>",
-  "author": "<author>",
   "source": "<source>",
   "website": "<website>",
   "mcVersion": "<mcVersion>",
@@ -21,12 +18,6 @@
 ```
 
 ## 参数
-
-### id (模组的唯一ID)
-
-类型: 字符串
-
-由作者填写的, 保证不会发生重复的模组ID, **建议为模组的包名**
 
 ### version (模组版本)
 
@@ -44,17 +35,15 @@
 
 类型: 符合 [语义化版本](https://semver.org/lang/zh-CN) 规则的MC版本
 
-### title (标题) - 可选
+例子:
 
-类型: 字符串
-
-模组的名字
-
-### author (作者名) - 可选
-
-类型: 字符串
-
-作者的ID
+```
+1.14.4
+>1.12.0
+~1.7.0
+1.15.*
+1.15-pre1
+```
 
 ### source (当前json的绝对网络地址) - 可选
 
