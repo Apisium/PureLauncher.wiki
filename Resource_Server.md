@@ -4,9 +4,10 @@
 
 ```json
 {
-  "type": "server",
+  "type": "Server",
   "ip": "<ip>",
-  "port": <port>
+  "port": <port>,
+  "hideAddress": true/false
 }
 ```
 
@@ -19,3 +20,7 @@
 ### port (服务器端口) - 可选, 默认为 `25565`
 
 类型: 整数
+
+### hideAddress (是否隐藏地址) - 可选, 默认为 `false`
+
+类型: 逻辑型 (false/true)
