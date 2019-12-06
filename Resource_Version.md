@@ -4,7 +4,7 @@
 
 ```json
 {
-  "type": "version",
+  "type": "Version",
   "version": "<version>",
   "json": <json>,
   "resources": <resources>,
