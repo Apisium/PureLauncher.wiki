@@ -8,7 +8,7 @@
   "version": "<version>",
   "json": <json>,
   "resources": <resources>,
-  "urls": [...<urls>],
+  "files": <files>,
   "source": "<source>",
   "website": "<website>",
   "mcVersion": "<mcVersion>",
@@ -56,11 +56,22 @@
 }
 ```
 
-### urls (版本Jar的下载地址) - 可选
+### files (版本 Jar或其他文件 的下载地址) - 可选
 
-类型: 字符串数组
+类型: 对象-键值对, 键为 `文件名`, 值为 `文件下载直链`
 
-必须填写直链!
+有一个单独的变量为 `{resolvedId}`, 用于表示当前序列化后的版本
+
+例子:
+
+```json
+{
+  "{resolvedId}.jar": "http://a.com/a.jar",
+  "b.png": "https://b.com/b.png"
+}
+```
+
+**注意: 必须填写直链!**
 
 ### mcVersion (支持的MC版本) - 可选, **建议填写**
 
