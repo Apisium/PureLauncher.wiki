@@ -1,5 +1,9 @@
 # PureLauncher
 
+## 插件
+
+- [编写与公布](./Plugin)
+
 ## 协议
 
 - [启动](./Protocol_Launch)
