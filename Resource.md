@@ -9,7 +9,7 @@
   "author": "<author>",
   "description": "<description>",
   "time": <time>,
-  "plugins": [<plugins>]
+  "plugins": <plugins>
 }
 ```
 
