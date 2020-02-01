@@ -15,7 +15,8 @@
   "api": [...<api>],
   "hashes": [...<hashes>],
   "extends": <extends>,
-  "updateUrl": "<updateUrl>"
+  "updateUrl": "<updateUrl>",
+  "isolation": true/false
 }
 ```
 
@@ -127,3 +128,11 @@
 建议json文件命名为: `版本ID-MC版本-latest.json` (如`minecraft-1.14.x-latest.json`)
 
 每次启动之前都会对版本进行更新检查, 如果发现了版本有新的就进行下载和安装
+
+### isolation (隔离模式) - 可选
+
+类型: 逻辑型
+
+该版本是否需要进行版本文件隔离, **默认不隔离**
+
+
