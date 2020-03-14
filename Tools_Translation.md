@@ -26,7 +26,7 @@ npm link
 
 用于检查是否多出或缺少词条。
 
-*Used to check for extra or missing entries.*
+*Used to check for redundant or missing entries.*
 
 ```bash
 pl-translation lint <语言名字/LanguageName>
