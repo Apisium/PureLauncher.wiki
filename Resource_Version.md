@@ -16,7 +16,10 @@
   "hashes": [...<hashes>],
   "extends": <extends>,
   "updateUrl": "<updateUrl>",
-  "isolation": true/false
+  "isolation": true/false,
+  "icon": "icon",
+  "useIdAsName": <useIdAsName>,
+  "serverHome": "serverHome"
 }
 ```
 
@@ -135,4 +138,22 @@
 
 该版本是否需要进行版本文件隔离, **默认不隔离**
 
+### icon (版本图标) - 可选
 
+类型: 字符串
+
+可以填写[这里](https://github.com/Apisium/PureLauncher/tree/master/src/assets/images/icons)的图标, 或者一个 *base64字符串*, 如 `data:image/png;base64,<data>`.
+
+### useIdAsName (是否使用ID作为版本名) - 可选
+
+类型: 逻辑型
+
+是否使用ID作为版本在 `versions` 文件夹下的文件名, 默认为: **false**
+
+### serverHome (服务器主页) - 可选
+
+类型: 字符串
+
+启动该版本时显示的界面, 可以为直接的链接, 比如 `https://www.baidu.com`, 也可以为 `/serverHome?host=<服务器IP>&port=<端口>&name=<服务器名字>&description=<服务器描述>&logo=<服务器LOGO,直链>`
+
+如果为后者, 地址中的参数均为可选参数
