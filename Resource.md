@@ -8,8 +8,7 @@
   "title": "<title>",
   "author": "<author>",
   "description": "<description>",
-  "time": <time>,
-  "plugins": <plugins>
+  "time": <time>
 }
 ```
 
@@ -44,15 +43,3 @@
 类型: 数值
 
 资源发布的具体时间戳
-
-### plugins (插件列表) - 可选
-
-类型: 对象
-
-实例:
-
-```json
-{
-  "@Apisium/plugin1": "https://example.com/plugin1.asar"
-}
-```
