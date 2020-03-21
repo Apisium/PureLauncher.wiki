@@ -10,7 +10,7 @@
   "source": "<source>",
   "website": "<website>",
   "mcVersion": "<mcVersion>",
-  "api": <api>,
+  "apis": <apis>,
   "hashes": [...<hashes>],
   "extends": <extends>,
   "updateUrl": "<updateUrl>"
@@ -57,7 +57,7 @@
 
 用于模组分享和推广
 
-### api (需要的API) - 可选
+### apis (需要的API) - 可选
 
 类型: 对象
 
