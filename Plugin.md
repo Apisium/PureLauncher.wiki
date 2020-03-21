@@ -6,7 +6,6 @@
 
 ### 所需程序
 
-- [Yarn](https://yarnpkg.com)
 - 一款代码编辑器, 如 [VSCode](https://code.visualstudio.com/)
 - 最新版本的 [PureLauncher](https://github.com/Apisium/PureLauncher)
 - [Git](https://git-scm.com/)
@@ -27,7 +26,7 @@ cd PureLauncherPluginTemplate
 #### 安装依赖
 
 ```bash
-yarn
+npm install
 ```
 
 #### 为启动器设置开发环境
@@ -51,7 +50,7 @@ DEV=true ./PureLauncher
 **必须等待启动器启动之后再运行以下命令**
 
 ```bash
-yarn start
+npm start
 ```
 
 之后就会看到相关提示, 正在编辑的插件将会自动加载
@@ -104,7 +103,7 @@ export default class MyPlugin extends Plugin {
 ### 打包
 
 ```bash
-yarn build
+npm run build
 ```
 
 之后就会在 `build` 文件夹生成打包后的插件
